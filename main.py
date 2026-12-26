@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Morning Lie one-sentence entry for make.fun (<=240 chars).
 
-Blind-test winner, 160 chars: Emergency Only card, three charges
-as evidence, goose-shaped lamp as absurd closer.
+Ten-round polish winner, 207 chars: Emergency Only card, Maya
+with receipts, morning lie survives breakfast.
 """
 import os
 
 ENTRY = (
-    "Every 7:55 I tell myself the credit card labeled 'Emergency Only' is for "
-    "disasters, though its last three charges were brunch, candles, and a "
-    "goose-shaped lamp."
+    "At 7:55 I swear the 'Emergency Only' card shields chaos; Maya, my "
+    "coupon-clipping, lamp-coveting neighbor, waves receipts—$42 brunch, "
+    "$13 candles, $79 lamp, $214 rescue—so the morning lie survives breakfast."
 )
 MAX_CHARS = 240
 
